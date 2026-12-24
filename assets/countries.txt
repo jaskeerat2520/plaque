@@ -1,0 +1,242 @@
+1|Zimbabwe|14645468
+2|Zambia|17861030
+3|Yemen|29161922
+4|Vietnam|96462106
+5|Venezuela|28515829
+6|Vatican|825
+7|Vanuatu|299882
+8|Uzbekistan|33580650
+9|Uruguay|3461734
+10|Micronesia|113815
+11|Marshall Is.|58791
+12|N. Mariana Is.|57216
+13|U.S. Virgin Is.|106631
+14|Guam|167294
+15|American Samoa|55312
+16|Puerto Rico|3193694
+17|United States of America|328239523|9147593|0.95
+18|S. Geo. and the Is.|30
+19|Br. Indian Ocean Ter.|3000
+20|Saint Helena|4534
+21|Pitcairn Is.|54
+22|Anguilla|14731
+23|Falkland Is.|3398
+24|Cayman Is.|64948
+25|Bermuda|63918
+26|British Virgin Is.|30030
+27|Turks and Caicos Is.|38191
+28|Montserrat|4649
+29|Jersey|107800
+30|Guernsey|62792
+31|Isle of Man|84584
+32|United Kingdom|66834405|241930|0.95
+33|United Arab Emirates|9770529
+34|Ukraine|44385155
+35|Uganda|44269594
+36|Turkmenistan|5942089
+37|Turkey|83429615
+38|Tunisia|11694719
+39|Trinidad and Tobago|1394973
+40|Tonga|104494
+41|Togo|8082366
+42|Timor-Leste|1293119
+43|Thailand|69625582
+44|Tanzania|58005463
+45|Tajikistan|9321018
+46|Taiwan|23568378
+47|Syria|17070135
+48|Switzerland|8574832
+49|Sweden|10285453
+50|eSwatini|1148130
+51|Suriname|581363
+52|S. Sudan|11062113
+53|Sudan|42813238
+54|Sri Lanka|21803000
+55|Spain|47076781
+56|South Korea|51709098
+57|South Africa|58558270
+58|Somalia|10192317
+59|Somaliland|5096159
+60|Solomon Is.|669823
+61|Slovakia|5454073
+62|Slovenia|2087946
+63|Singapore|5703569
+64|Sierra Leone|7813215
+65|Seychelles|97625
+66|Serbia|6944975
+67|Senegal|16296364
+68|Saudi Arabia|34268528
+69|São Tomé and Principe|215056
+70|San Marino|33860
+71|Samoa|197097
+72|St. Vin. and Gren.|110589
+73|Saint Lucia|182790
+74|St. Kitts and Nevis|52834
+75|Rwanda|12626950
+76|Russia|144373535
+77|Romania|19356544
+78|Qatar|2832067
+79|Portugal|10269417
+80|Poland|37970874
+81|Philippines|108116615
+82|Peru|32510453
+83|Paraguay|7044636
+84|Papua New Guinea|8776109
+85|Panama|4246439
+86|Palau|18008
+87|Pakistan|216565318
+88|Oman|4974986
+89|Norway|5347896
+90|North Korea|25666161
+91|Nigeria|200963599|910768|0.3
+92|Niger|23310715
+93|Nicaragua|6545502
+94|New Zealand|4917000
+95|Niue|1620
+96|Cook Is.|17459
+97|Netherlands|17332850
+98|Aruba|106314
+99|Curaçao|157538
+100|Nepal|28608710
+101|Nauru|12581
+102|Namibia|2494530
+103|Mozambique|30366036
+104|Morocco|36471769
+105|W. Sahara|603253
+106|Montenegro|622137
+107|Mongolia|3225167
+108|Moldova|2657637
+109|Monaco|38964
+110|Mexico|127575529
+111|Mauritius|1265711
+112|Mauritania|4525696
+113|Malta|502653
+114|Mali|19658031
+115|Maldives|530953
+116|Malaysia|31949777
+117|Malawi|18628747
+118|Madagascar|26969307
+119|North Macedonia|2083459
+120|Luxembourg|619896
+121|Lithuania|2786844
+122|Liechtenstein|38019
+123|Libya|6777452
+124|Liberia|4937374
+125|Lesotho|2125268
+126|Lebanon|6855713
+127|Latvia|1912789
+128|Laos|7169455
+129|Kyrgyzstan|6456900
+130|Kuwait|4207083
+131|Kosovo|1794248
+132|Kiribati|117606
+133|Kenya|52573973
+134|Kazakhstan|18513930
+135|Jordan|10101694
+136|Japan|126264931|364485|0.8
+137|Jamaica|2948279
+138|Italy|60297396
+139|Israel|9053300
+140|Palestine|4685306
+141|Ireland|4941444
+142|Iraq|39309783
+143|Iran|82913906
+144|Indonesia|270625568
+145|India|1366417754|2973193|0.7
+146|Iceland|361313
+147|Hungary|9769949
+148|Honduras|9746117
+149|Haiti|11263077
+150|Guyana|782766
+151|Guinea-Bissau|1920922
+152|Guinea|12771246
+153|Guatemala|16604026
+154|Grenada|112003
+155|Greece|10716322
+156|Ghana|30417856
+157|Germany|83132799
+158|Georgia|3720382
+159|Gambia|2347706
+160|Gabon|2172579
+161|France|67059887
+162|St. Pierre and Miquelon|5997
+163|Wallis and Futuna Is.|11558
+164|St-Martin|38002
+165|St-Barthélemy|9961
+166|Fr. Polynesia|279287
+167|New Caledonia|287800
+168|Fr. S. Antarctic Lands|140
+169|Åland|29884
+170|Finland|5520314
+171|Fiji|889953
+172|Ethiopia|112078730
+173|Estonia|1326590
+174|Eritrea|6081196
+175|Eq. Guinea|1355986
+176|El Salvador|6453553
+177|Egypt|100388073
+178|Ecuador|17373662
+179|Dominican Rep.|10738958
+180|Dominica|71808
+181|Djibouti|973560
+182|Greenland|56225
+183|Faeroe Is.|48678
+184|Denmark|5818553
+185|Czechia|10669709
+186|N. Cyprus|326000
+187|Cyprus|1198575
+188|Cuba|11333483
+189|Croatia|4067500
+190|Côte d'Ivoire|25716544
+191|Costa Rica|5047561
+192|Dem. Rep. Congo|86790567
+193|Congo|5380508
+194|Comoros|850886
+195|Colombia|50339443
+196|China|1397715000|9326410|0.85
+197|Macao|640445
+198|Hong Kong|7507400
+199|Chile|18952038
+200|Chad|15946876
+201|Central African Rep.|4745185
+202|Cabo Verde|549935
+203|Canada|37589262|9093507|0.7
+204|Cameroon|25876380
+205|Cambodia|16486542
+206|Myanmar|54045420
+207|Burundi|11530580
+208|Burkina Faso|20321378
+209|Bulgaria|6975761
+210|Brunei|433285
+211|Brazil|211049527|8358140|0.5
+212|Botswana|2303697
+213|Bosnia and Herz.|3301000
+214|Bolivia|11513100
+215|Bhutan|763092
+216|Benin|11801151
+217|Belize|390353
+218|Belgium|11484055
+219|Belarus|9466856
+220|Barbados|287025
+221|Bangladesh|163046161|130170|0.25
+222|Bahrain|1641172
+223|Bahamas|389482
+224|Azerbaijan|10023318
+225|Austria|8877067
+226|Australia|25364307|7633565|0.6
+227|Indian Ocean Ter.|2387
+228|Heard I. and McDonald Is.|0
+229|Norfolk Island|2169
+230|Ashmore and Cartier Is.|0
+231|Armenia|2957731
+232|Argentina|44938712
+233|Antigua and Barb.|97118
+234|Angola|31825295
+235|Andorra|77142
+236|Algeria|43053054
+237|Albania|2854191
+238|Afghanistan|38041754
+239|Siachen Glacier|6000
+240|Antarctica|4490
+241|Sint Maarten|40733
+242|Tuvalu|11646
